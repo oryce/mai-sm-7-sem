@@ -8,4 +8,4 @@ coursework:
 	cd coursework && $(LATEXMK) kursovaya.tex
 
 theory:
-	cd theory && $(LATEXMK) teoriya-part1.tex teoriya-part2.tex
+	cd theory && $(LATEXMK) teoriya-part1.tex teoriya-part2.tex teoriya-part3.tex
