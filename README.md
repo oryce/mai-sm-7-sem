@@ -9,12 +9,37 @@
 
 ## Материалы из учебных чатов
 
-- [Первоначальное задание](materials/assignments/coursework-original.pdf) и [уточнённая версия](materials/assignments/coursework-requirements.pdf). В уточнённой версии отдельно сформулированы детерминизация и минимизация автомата в части 1.
-- [Конспект алгоритмов](materials/theory/grammar-and-parsing-algorithms.pdf). Преобразования грамматик, построение автоматов и синтаксический анализ.
-- [Примеры регулярных выражений](materials/theory/regular-expression-examples.pdf). Паттерн-модели регулярных языков и их применение в части 1 курсового проекта.
-- [Лемма о накачке](materials/theory/pumping-lemma.pdf). Формулировка, доказательство и применение к регулярным языкам.
-- [LL(k)-грамматики](materials/parsing/ll-k.pdf) и [LR(k)-анализатор](materials/parsing/lr-k.pdf). Восходящий и нисходящий разбор.
+### Задания и оформление
+
+- [Уточнённое задание на курсовой проект](materials/assignments/coursework-requirements.pdf).
+- [План практических работ 1–4 с примерами](materials/assignments/practical-work-plan.pdf).
+- [28 вариантов КС-грамматик для части 2](materials/assignments/grammar-variants.pdf).
+- [Эскиз оформления второй части курсового проекта](materials/assignments/coursework-part2-layout.pdf).
+
+### Лекции
+
+- [Лекция 9. Теория формальных грамматик](materials/lectures/formal-grammars.pdf).
+- [Лекция 23 октября. Приведённые и неоднозначные КС-грамматики](materials/lectures/context-free-grammars-23-oct.pdf).
+- [Элементы теории трансляции](materials/lectures/translation-theory.pdf).
+
+### Теория и алгоритмы
+
+- [Примеры паттерн-моделей регулярных языков](materials/theory/regular-expression-examples.pdf), [синтаксис регулярных выражений](materials/theory/regular-expression-syntax.pdf) и [справка по C# Regex](materials/theory/regular-expressions-csharp.pdf).
+- [Преобразование НКА в ДКА](materials/theory/nfa-to-dfa.pdf) и [лемма о накачке](materials/theory/pumping-lemma.pdf).
+- [Алгоритмы для КС-грамматик](materials/theory/context-free-grammar-algorithms.pdf). [Оригинал в библиотеке ЮФУ](https://hub.sfedu.ru/storage/1/870152/eebad569-47c2-4942-a9db-f629a9846351/).
+- [Магазинные автоматы. Глава 5](materials/theory/pushdown-automata-ch5.pdf).
+- [Конспект алгоритмов по всем частям курсового проекта](materials/theory/grammar-and-parsing-algorithms.pdf).
+
+### Синтаксический разбор
+
+- [LL(k)-грамматики](materials/parsing/ll-k.pdf) и [LR(k)-анализатор](materials/parsing/lr-k.pdf).
 - [Пример построения LL- и LR-анализаторов](materials/parsing/ll-lr-worked-example.pdf). Управляющие таблицы и разбор входных цепочек.
+
+### Учебники
+
+- В. А. Соколов. «Введение в теорию формальных языков». ЯрГУ, 2014. [PDF в библиотеке ЯрГУ](http://www.lib.uniyar.ac.ru/edocs/iuni/20140406.pdf).
+- [«Теория автоматов и формальных языков»](https://djvu.online/file/20CkMDW5pgFtx). Учебник из загрузок чата с упражнениями, вариантами и примером выполнения курсовой.
+- А. Ахо, М. Лам, Р. Сети, Д. Ульман. «Компиляторы. Принципы, технологии и инструментарий». [Библиографическая карточка второго издания](https://rusist.info/book/1235360).
 
 ## Сборка PDF
 
