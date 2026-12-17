@@ -1,0 +1,32 @@
+name: XeLaTeX PDFs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build PDFs with XeLaTeX
+        uses: xu-cheng/texlive-action@22c04326a5d855880f9d39bb955138bf11c6df80 # v3
+        with:
+          docker_image: ghcr.io/xu-cheng/texlive-debian@sha256:22744fff0ca3b6740310ade1121e0327ff3c6302a0decadc513ea82b7c3ef9ed
+          run: |
+            apt-get update -qq
+            apt-get install -y --no-install-recommends fonts-liberation make python3
+            make pdf
+      - name: Upload PDFs
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: pdf
+          path: build/*.pdf
+          if-no-files-found: error
