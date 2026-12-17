@@ -7,6 +7,15 @@
 - [Справочник, часть 2](theory/teoriya-part2.tex). Контекстно-свободные грамматики, нормальные формы и магазинные автоматы.
 - [Программы из курсовой](coursework/src/). `ka.py` реализует конечный автомат, `pda.py` — магазинный автомат.
 
+## Материалы из учебных чатов
+
+- [Первоначальное задание](materials/assignments/coursework-original.pdf) и [уточнённая версия](materials/assignments/coursework-requirements.pdf). В уточнённой версии отдельно сформулированы детерминизация и минимизация автомата в части 1.
+- [Конспект алгоритмов](materials/theory/grammar-and-parsing-algorithms.pdf). Преобразования грамматик, построение автоматов и синтаксический анализ.
+- [Примеры регулярных выражений](materials/theory/regular-expression-examples.pdf). Паттерн-модели регулярных языков и их применение в части 1 курсового проекта.
+- [Лемма о накачке](materials/theory/pumping-lemma.pdf). Формулировка, доказательство и применение к регулярным языкам.
+- [LL(k)-грамматики](materials/parsing/ll-k.pdf) и [LR(k)-анализатор](materials/parsing/lr-k.pdf). Восходящий и нисходящий разбор.
+- [Пример построения LL- и LR-анализаторов](materials/parsing/ll-lr-worked-example.pdf). Управляющие таблицы и разбор входных цепочек.
+
 ## Сборка PDF
 
 Понадобятся актуальный TeX Live с XeLaTeX, `latexmk` и `minted` 3, шрифты Liberation, Python 3 и GNU Make.
